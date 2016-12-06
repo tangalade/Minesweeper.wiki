@@ -1,0 +1,3 @@
+A purely Java automatic Minesweeper solver.
+
+Adapted to work with both the classic Microsoft Minesweeper from Windows XP and earlier, and the later Microsoft Minesweeper from Windows Vista and 7. The classic solver is much more accurate, as the window cannot be resized, making the parsing of each square exact. The later version has variable size squares, so the program has to determine what each square is. I did not invest any time in learning about image reading, so I simply did a closest-match comparison to saved images of each possible number.
